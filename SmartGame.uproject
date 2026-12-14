@@ -30,6 +30,18 @@
 		{
 			"Name": "SmartNavigationUI",
 			"Enabled": true
+		},
+		{
+			"Name": "SmartEOSInterfaces",
+			"Enabled": true
+		},
+		{
+			"Name": "SmartEOS",
+			"Enabled": true
+		},
+		{
+			"Name": "SmartEOSSystems",
+			"Enabled": true
 		}
 	]
 }
